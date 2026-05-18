@@ -3,7 +3,7 @@ import Footer from "../../components/footer";
 
 async function getPost(slug: string) {
   const res = await fetch(
-    `http://localhost/demoqualysec/wp-json/wp/v2/posts?slug=${slug}&_embed`,
+    `https://floralwhite-wombat-415522.hostingersite.com/wp-json/wp/v2/posts?slug=${slug}&_embed`,
     {
       cache: "no-store",
     }

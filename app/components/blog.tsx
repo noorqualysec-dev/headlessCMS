@@ -2,7 +2,7 @@ import Link from "next/link";
 
 async function getPosts() {
   const res = await fetch(
-    "http://localhost/demoqualysec/wp-json/wp/v2/posts?_embed",
+    "https://floralwhite-wombat-415522.hostingersite.com/wp-json/wp/v2/posts?_embed",
     {
       cache: "no-store",
     }
